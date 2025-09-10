@@ -14,7 +14,7 @@ NEAR_THRESHOLD = 0.05  # 50 metres
 
 
 def search_address_with_ogcio(address):
-    ogcio_url = "https://www.als.ogcio.gov.hk/lookup?q={}&n={}".format(
+    ogcio_url = "https://www.als.gov.hk/lookup?q={}&n={}".format(
         parse.quote(address), OGCIO_RECORD_COUNT
     )
     post_response = urllib.request.urlopen(url=ogcio_url)
